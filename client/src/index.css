@@ -1,0 +1,18 @@
+@import "tailwindcss";
+@import url('https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400..700&display=swap');
+
+
+.bg-image{
+          background-image: url("https://cohort-hackathon.onrender.com/background.png");
+          background-size: cover;
+          background-position: center;
+          background-repeat: no-repeat;
+}
+
+.font{
+          font-family: 'Dancing Script', cursive;
+}
+
+.upward-drop {
+  filter: drop-shadow(0 -15px 25px rgba(0, 0, 0, 0.3));
+}
